@@ -22,10 +22,6 @@
    ],
    "history": [
     {
-     "at": "2026-11-17T12:11:08.678Z",
-     "count": 2
-    },
-    {
      "at": "2026-11-18T11:59:45.882Z",
      "count": 2
     },
@@ -140,12 +136,16 @@
     {
      "at": "2026-12-17T10:14:26.349Z",
      "count": 2
+    },
+    {
+     "at": "2026-12-18T09:54:38.960Z",
+     "count": 2
     }
    ],
    "source": "page",
    "error": null,
    "newCount": 0,
-   "lastChecked": "2026-12-17T10:14:26.349Z"
+   "lastChecked": "2026-12-18T09:54:38.960Z"
   },
   {
    "id": "d25af095-a85a-4e99-96c4-c5d523eaff5e",
@@ -221,10 +221,6 @@
     }
    ],
    "history": [
-    {
-     "at": "2026-11-17T12:11:09.091Z",
-     "count": 11
-    },
     {
      "at": "2026-11-18T11:59:46.195Z",
      "count": 11
@@ -340,12 +336,16 @@
     {
      "at": "2026-12-17T10:14:26.674Z",
      "count": 11
+    },
+    {
+     "at": "2026-12-18T09:54:39.223Z",
+     "count": 11
     }
    ],
    "source": "links",
    "error": null,
    "newCount": 0,
-   "lastChecked": "2026-12-17T10:14:26.674Z"
+   "lastChecked": "2026-12-18T09:54:39.223Z"
   },
   {
    "id": "20dfe827-9259-46e3-85b0-409a9965b015",
@@ -354,10 +354,6 @@
    "addedAt": "2026-10-06T16:51:44.585Z",
    "jobs": [],
    "history": [
-    {
-     "at": "2026-11-17T12:11:10.020Z",
-     "count": 0
-    },
     {
      "at": "2026-11-18T11:59:47.029Z",
      "count": 0
@@ -473,12 +469,16 @@
     {
      "at": "2026-12-17T10:14:27.380Z",
      "count": 0
+    },
+    {
+     "at": "2026-12-18T09:54:39.531Z",
+     "count": 0
     }
    ],
    "source": "none",
    "error": null,
    "newCount": 0,
-   "lastChecked": "2026-12-17T10:14:27.380Z"
+   "lastChecked": "2026-12-18T09:54:39.531Z"
   },
   {
    "url": "https://hardwareintelligence.ai/",
@@ -487,10 +487,6 @@
    "addedAt": "2026-10-01T10:20:02.788Z",
    "jobs": [],
    "history": [
-    {
-     "at": "2026-11-17T12:11:10.416Z",
-     "count": 0
-    },
     {
      "at": "2026-11-18T11:59:47.500Z",
      "count": 0
@@ -606,12 +602,16 @@
     {
      "at": "2026-12-17T10:14:27.778Z",
      "count": 0
+    },
+    {
+     "at": "2026-12-18T09:54:39.809Z",
+     "count": 0
     }
    ],
    "source": "none",
    "error": null,
    "newCount": 0,
-   "lastChecked": "2026-12-17T10:14:27.778Z"
+   "lastChecked": "2026-12-18T09:54:39.809Z"
   },
   {
    "url": "https://cuebench.dev/",
@@ -645,10 +645,6 @@
     }
    ],
    "history": [
-    {
-     "at": "2026-11-17T12:11:10.726Z",
-     "count": 4
-    },
     {
      "at": "2026-11-18T11:59:47.663Z",
      "count": 4
@@ -764,12 +760,16 @@
     {
      "at": "2026-12-17T10:14:27.996Z",
      "count": 4
+    },
+    {
+     "at": "2026-12-18T09:54:39.998Z",
+     "count": 4
     }
    ],
    "source": "page",
    "error": null,
    "newCount": 0,
-   "lastChecked": "2026-12-17T10:14:27.996Z"
+   "lastChecked": "2026-12-18T09:54:39.998Z"
   },
   {
    "url": "https://inkbox.ai/",
@@ -778,10 +778,6 @@
    "addedAt": "2026-10-01T10:20:02.788Z",
    "jobs": [],
    "history": [
-    {
-     "at": "2026-11-17T12:11:11.624Z",
-     "count": 0
-    },
     {
      "at": "2026-11-18T11:59:48.031Z",
      "count": 0
@@ -897,12 +893,16 @@
     {
      "at": "2026-12-17T10:14:28.940Z",
      "count": 0
+    },
+    {
+     "at": "2026-12-18T09:54:41.018Z",
+     "count": 0
     }
    ],
    "source": "none",
    "error": null,
    "newCount": 0,
-   "lastChecked": "2026-12-17T10:14:28.940Z"
+   "lastChecked": "2026-12-18T09:54:41.018Z"
   },
   {
    "url": "https://www.agent37.com/",
@@ -911,10 +911,6 @@
    "addedAt": "2026-10-01T10:20:02.788Z",
    "jobs": [],
    "history": [
-    {
-     "at": "2026-11-17T12:11:12.848Z",
-     "count": 0
-    },
     {
      "at": "2026-11-18T11:59:48.609Z",
      "count": 0
@@ -1030,12 +1026,16 @@
     {
      "at": "2026-12-17T10:14:29.804Z",
      "count": 0
+    },
+    {
+     "at": "2026-12-18T09:54:41.502Z",
+     "count": 0
     }
    ],
    "source": "none",
    "error": null,
    "newCount": 0,
-   "lastChecked": "2026-12-17T10:14:29.804Z"
+   "lastChecked": "2026-12-18T09:54:41.502Z"
   },
   {
    "url": "https://www.archgen.tech/careers/",
@@ -1190,8 +1190,8 @@
    "source": "page",
    "error": "HTTP 404 for https://www.archgen.tech/careers/",
    "newCount": 0,
-   "lastChecked": "2026-12-17T10:14:30.357Z"
+   "lastChecked": "2026-12-18T09:54:41.830Z"
   }
  ],
- "updatedAt": "2026-12-17T10:14:30.357Z"
+ "updatedAt": "2026-12-18T09:54:41.830Z"
 }
