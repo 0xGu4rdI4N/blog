@@ -22,10 +22,6 @@
    ],
    "history": [
     {
-     "at": "2026-11-21T11:30:28.730Z",
-     "count": 2
-    },
-    {
      "at": "2026-11-22T11:44:59.155Z",
      "count": 2
     },
@@ -140,12 +136,16 @@
     {
      "at": "2026-12-21T10:58:02.029Z",
      "count": 2
+    },
+    {
+     "at": "2026-12-22T10:35:03.927Z",
+     "count": 2
     }
    ],
    "source": "page",
    "error": null,
    "newCount": 0,
-   "lastChecked": "2026-12-21T10:58:02.029Z"
+   "lastChecked": "2026-12-22T10:35:03.927Z"
   },
   {
    "id": "d25af095-a85a-4e99-96c4-c5d523eaff5e",
@@ -221,10 +221,6 @@
     }
    ],
    "history": [
-    {
-     "at": "2026-11-21T11:30:29.662Z",
-     "count": 11
-    },
     {
      "at": "2026-11-22T11:44:59.662Z",
      "count": 11
@@ -340,12 +336,16 @@
     {
      "at": "2026-12-21T10:58:02.413Z",
      "count": 11
+    },
+    {
+     "at": "2026-12-22T10:35:04.245Z",
+     "count": 11
     }
    ],
    "source": "links",
    "error": null,
    "newCount": 0,
-   "lastChecked": "2026-12-21T10:58:02.413Z"
+   "lastChecked": "2026-12-22T10:35:04.245Z"
   },
   {
    "id": "20dfe827-9259-46e3-85b0-409a9965b015",
@@ -354,10 +354,6 @@
    "addedAt": "2026-10-06T16:51:44.585Z",
    "jobs": [],
    "history": [
-    {
-     "at": "2026-11-21T11:30:30.371Z",
-     "count": 0
-    },
     {
      "at": "2026-11-22T11:45:00.658Z",
      "count": 0
@@ -473,12 +469,16 @@
     {
      "at": "2026-12-21T10:58:03.120Z",
      "count": 0
+    },
+    {
+     "at": "2026-12-22T10:35:05.199Z",
+     "count": 0
     }
    ],
    "source": "none",
    "error": null,
    "newCount": 0,
-   "lastChecked": "2026-12-21T10:58:03.120Z"
+   "lastChecked": "2026-12-22T10:35:05.199Z"
   },
   {
    "url": "https://hardwareintelligence.ai/",
@@ -487,10 +487,6 @@
    "addedAt": "2026-10-01T10:20:02.788Z",
    "jobs": [],
    "history": [
-    {
-     "at": "2026-11-21T11:30:30.657Z",
-     "count": 0
-    },
     {
      "at": "2026-11-22T11:45:01.123Z",
      "count": 0
@@ -606,12 +602,16 @@
     {
      "at": "2026-12-21T10:58:03.708Z",
      "count": 0
+    },
+    {
+     "at": "2026-12-22T10:35:05.638Z",
+     "count": 0
     }
    ],
    "source": "none",
    "error": null,
    "newCount": 0,
-   "lastChecked": "2026-12-21T10:58:03.708Z"
+   "lastChecked": "2026-12-22T10:35:05.638Z"
   },
   {
    "url": "https://cuebench.dev/",
@@ -645,10 +645,6 @@
     }
    ],
    "history": [
-    {
-     "at": "2026-11-21T11:30:30.839Z",
-     "count": 4
-    },
     {
      "at": "2026-11-22T11:45:01.410Z",
      "count": 4
@@ -764,24 +760,31 @@
     {
      "at": "2026-12-21T10:58:03.943Z",
      "count": 4
+    },
+    {
+     "at": "2026-12-22T10:35:05.871Z",
+     "count": 4
     }
    ],
    "source": "page",
    "error": null,
    "newCount": 0,
-   "lastChecked": "2026-12-21T10:58:03.943Z"
+   "lastChecked": "2026-12-22T10:35:05.871Z"
   },
   {
    "url": "https://inkbox.ai/",
    "name": "Inkbox",
    "id": "19e2909e-6405-4632-886f-8cf7f8d1a2c5",
    "addedAt": "2026-10-01T10:20:02.788Z",
-   "jobs": [],
-   "history": [
+   "jobs": [
     {
-     "at": "2026-11-21T11:30:31.293Z",
-     "count": 0
-    },
+     "title": "For AI agent developers Put the AI agents you build on iMessage, phone and email, with only one API. Start building →",
+     "url": "https://inkbox.ai/use-cases/ai-agent-builders",
+     "firstSeen": "2026-12-22T10:35:06.088Z",
+     "isNew": true
+    }
+   ],
+   "history": [
     {
      "at": "2026-11-22T11:45:02.081Z",
      "count": 0
@@ -897,12 +900,16 @@
     {
      "at": "2026-12-21T10:58:04.498Z",
      "count": 0
+    },
+    {
+     "at": "2026-12-22T10:35:06.088Z",
+     "count": 1
     }
    ],
-   "source": "none",
+   "source": "links",
    "error": null,
-   "newCount": 0,
-   "lastChecked": "2026-12-21T10:58:04.498Z"
+   "newCount": 1,
+   "lastChecked": "2026-12-22T10:35:06.088Z"
   },
   {
    "url": "https://www.agent37.com/",
@@ -911,10 +918,6 @@
    "addedAt": "2026-10-01T10:20:02.788Z",
    "jobs": [],
    "history": [
-    {
-     "at": "2026-11-21T11:30:31.844Z",
-     "count": 0
-    },
     {
      "at": "2026-11-22T11:45:02.824Z",
      "count": 0
@@ -1030,12 +1033,16 @@
     {
      "at": "2026-12-21T10:58:04.978Z",
      "count": 0
+    },
+    {
+     "at": "2026-12-22T10:35:06.880Z",
+     "count": 0
     }
    ],
    "source": "none",
    "error": null,
    "newCount": 0,
-   "lastChecked": "2026-12-21T10:58:04.978Z"
+   "lastChecked": "2026-12-22T10:35:06.880Z"
   },
   {
    "url": "https://www.archgen.tech/careers/",
@@ -1190,8 +1197,8 @@
    "source": "page",
    "error": "HTTP 404 for https://www.archgen.tech/careers/",
    "newCount": 0,
-   "lastChecked": "2026-12-21T10:58:05.346Z"
+   "lastChecked": "2026-12-22T10:35:07.695Z"
   }
  ],
- "updatedAt": "2026-12-21T10:58:05.347Z"
+ "updatedAt": "2026-12-22T10:35:07.695Z"
 }
