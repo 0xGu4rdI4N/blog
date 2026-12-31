@@ -19,7 +19,7 @@ export default function Navbar() {
 
     return (
         <nav className="w-full py-8 bg-transparent">
-            <div className="max-w-2xl mx-auto px-6 flex items-center justify-center gap-8">
+            <div className="max-w-2xl mx-auto px-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
                 {navItems.map((item) => {
                     const isActive = pathname === item.path || (item.path !== '/' && pathname.startsWith(item.path));
 
@@ -27,9 +27,9 @@ export default function Navbar() {
                         <Link
                             key={item.path}
                             href={item.path}
-                            className={`text-sm font-medium transition-colors ${isActive
-                                ? 'text-black dark:text-white font-bold'
-                                : 'text-gray-500 hover:text-black dark:text-gray-400 dark:hover:text-white'
+                            className={`text-base transition-colors ${isActive
+                                ? 'text-emerald-700 dark:text-emerald-300 font-bold'
+                                : 'text-emerald-500 hover:text-emerald-700 dark:text-emerald-400 dark:hover:text-emerald-300'
                                 }`}
                         >
                             {item.name}

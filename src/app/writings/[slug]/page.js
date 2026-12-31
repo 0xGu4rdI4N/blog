@@ -17,7 +17,7 @@ export default async function Post({ params }) {
     const postData = await getPostData(slug);
 
     return (
-        <article className="pt-32 pb-24 px-6 max-w-3xl mx-auto">
+        <article className="pt-8 pb-16 px-6 max-w-3xl mx-auto">
             <Link href="/writings" className="inline-flex items-center gap-2 text-sm text-slate-500 hover:text-emerald-500 mb-8 transition-colors">
                 <ChevronLeft size={16} /> Back to Archive
             </Link>
@@ -46,8 +46,8 @@ export default async function Post({ params }) {
 
             {/* The Content Renderer */}
             <div
-                className="prose dark:prose-invert max-w-none text-[16.5px] leading-relaxed
-                   prose-headings:font-sans prose-headings:tracking-tight prose-headings:font-bold
+                className="prose dark:prose-invert max-w-none text-[19px] leading-relaxed
+                   prose-headings:font-serif prose-headings:tracking-tight prose-headings:font-bold
                    prose-h2:text-2xl prose-h2:mt-10 prose-h2:mb-4
                    prose-h3:text-xl prose-h3:mt-7 prose-h3:mb-3
                    prose-p:leading-relaxed prose-p:text-slate-700 dark:prose-p:text-slate-300
@@ -55,7 +55,7 @@ export default async function Post({ params }) {
                    prose-strong:text-slate-900 dark:prose-strong:text-slate-100
                    prose-code:text-emerald-600 dark:prose-code:text-emerald-400 prose-code:font-mono prose-code:font-medium prose-code:before:content-none prose-code:after:content-none
                    prose-pre:bg-[#1e1e1e] prose-pre:border prose-pre:border-neutral-800 prose-pre:rounded-xl
-                   dark:prose-math:text-cyan-400 prose-math:text-emerald-600"
+                   dark:prose-math:text-emerald-400 prose-math:text-emerald-600"
                 dangerouslySetInnerHTML={{ __html: postData.contentHtml }}
             />
 
